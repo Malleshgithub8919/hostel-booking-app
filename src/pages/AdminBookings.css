@@ -1,0 +1,85 @@
+.admin-bookings-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.admin-booking-card {
+    background: var(--bg-card);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 2px 8px var(--shadow);
+}
+
+.admin-booking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.admin-booking-id {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-family: monospace;
+}
+
+.admin-booking-hotel {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    color: var(--text-primary);
+}
+
+.admin-booking-room {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 0 0 var(--spacing-md) 0;
+}
+
+.admin-booking-details {
+    background: var(--bg-main);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.admin-booking-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    font-size: 14px;
+}
+
+.admin-booking-row .label {
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.admin-booking-row .value {
+    color: var(--text-primary);
+    font-weight: 600;
+    text-align: right;
+}
+
+.admin-booking-total {
+    border-top: 2px solid var(--border);
+    margin-top: var(--spacing-sm);
+    padding-top: var(--spacing-sm);
+    font-size: 16px;
+}
+
+.admin-booking-total .value {
+    color: var(--primary);
+    font-size: 18px;
+}
+
+.admin-booking-footer {
+    padding-top: var(--spacing-sm);
+    border-top: 1px solid var(--border);
+}
+
+.booking-date-small {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
